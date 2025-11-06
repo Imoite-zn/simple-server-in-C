@@ -1,0 +1,5 @@
+-TCP socket -> bind to :8080
+-listen for incoming clients
+-accept returns a client socket
+-send HTTP header(note the \r\n\r\n)
+-stream file bytes, close
